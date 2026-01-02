@@ -1,0 +1,2 @@
+Qui ci sono tutti i miei lavori svolti durante il corso frontend/backend di ItConsulting, sono comprese anche esercitazioni semplici come creazioni di calcolatrici o di un dado. I linguaggi utilizzati sono java, javascript, html, css, mysql.
+In seguito verrà aggiunto anche un progetto con  java enterprise, al suo interno ci sarà l'unione di tutti questi linguaggi di programmazione per la creazione di un sito universitario.
